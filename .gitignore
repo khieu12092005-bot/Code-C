@@ -1,0 +1,41 @@
+# ========================
+# Bản .gitignore cho lập trình C/C++
+# ========================
+
+# File biên dịch (output)
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
+
+# Tập tin sao lưu hoặc swap
+*~
+*.swp
+*.swo
+*.bak
+
+# File log hoặc dump
+*.log
+*.stackdump
+
+# Thư mục build hoặc bin
+/build/
+/bin/
+/Debug/
+/Release/
+
+# Các thư mục ẩn/IDE sinh ra
+.vscode/
+.idea/
+*.cbp
+*.depend
+*.layout
+*.dev
+
+# Hệ thống
+.DS_Store
+Thumbs.db
+desktop.ini
